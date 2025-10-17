@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Excel International Courier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Excel International Courier</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="track.html">Track Shipment</a>
+      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="booking">
+      <h2>Book a Shipment</h2>
+      <form id="bookingForm">
+        <label>Sender Name:</label>
+        <input type="text" id="senderName" required>
+
+        <label>Receiver Name:</label>
+        <input type="text" id="receiverName" required>
+
+        <label>Origin:</label>
+        <input type="text" id="origin" required>
+
+        <label>Destination:</label>
+        <input type="text" id="destination" required>
+
+        <label>Package Weight (kg):</label>
+        <input type="number" id="weight" required>
+
+        <button type="submit">Book Shipment</button>
+      </form>
+      <p id="bookingResult"></p>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Excel International Courier is a trusted logistics partner offering global
+        parcel delivery, cargo management, and fast-track shipment services.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: info@excelcourier.com</p>
+      <p>Phone: +234 800 000 0000</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Excel International Courier. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
